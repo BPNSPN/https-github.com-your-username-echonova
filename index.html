@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School, Class, Game Modules</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f3f4f6;
+        margin: 0;
+        padding: 32px 0;
+        display: flex;
+        justify-content: center;
+      }
+
+      .page {
+        width: 600px;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+        overflow: hidden;
+      }
+
+      header {
+        background: linear-gradient(120deg, #2563eb, #7c3aed);
+        color: #ffffff;
+        padding: 32px 40px;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 28px;
+      }
+
+      header p {
+        margin: 8px 0 0;
+        font-size: 16px;
+        opacity: 0.9;
+      }
+
+      main {
+        padding: 32px 40px;
+        display: grid;
+        gap: 24px;
+      }
+
+      .module {
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        padding: 24px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        background: radial-gradient(circle at top left, rgba(37, 99, 235, 0.08), transparent 55%);
+      }
+
+      .module:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+      }
+
+      .module h2 {
+        margin: 0 0 12px;
+        font-size: 22px;
+        color: #1e293b;
+      }
+
+      .module p {
+        margin: 0 0 16px;
+        color: #475569;
+        line-height: 1.6;
+      }
+
+      .module ul {
+        margin: 0;
+        padding-left: 20px;
+        color: #1e293b;
+        line-height: 1.5;
+      }
+
+      footer {
+        padding: 24px 40px;
+        border-top: 1px solid #e2e8f0;
+        background: #f8fafc;
+        text-align: center;
+        color: #64748b;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <h1>Learning & Play Hub</h1>
+        <p>Explore the core modules for our community: School, Class, and Game.</p>
+      </header>
+      <main>
+        <section class="module" id="school-module">
+          <h2>School Module</h2>
+          <p>
+            Manage the school at the highest level, connect departments, and ensure every learner has the support they need.
+          </p>
+          <ul>
+            <li>School-wide announcements hub</li>
+            <li>Faculty and staff directory</li>
+            <li>Resource scheduling and calendar</li>
+          </ul>
+        </section>
+        <section class="module" id="class-module">
+          <h2>Class Module</h2>
+          <p>
+            Dive into the classroom experience. Organize assignments, track progress, and collaborate with classmates.
+          </p>
+          <ul>
+            <li>Lesson plans and learning materials</li>
+            <li>Homework submission and feedback</li>
+            <li>Discussion threads and group projects</li>
+          </ul>
+        </section>
+        <section class="module" id="game-module">
+          <h2>Game Module</h2>
+          <p>
+            Gamify learning for extra motivation. Spark friendly competition and reward progress through play.
+          </p>
+          <ul>
+            <li>Achievements and badge collection</li>
+            <li>Class leaderboards and scoring</li>
+            <li>Mini-games aligned with curriculum</li>
+          </ul>
+        </section>
+      </main>
+      <footer>
+        &copy; 2025 Learning &amp; Play Hub. Built for inspiring curiosity.
+      </footer>
+    </div>
+  </body>
+</html>
